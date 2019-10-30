@@ -34,4 +34,6 @@ You can get the ClientTrackingID using “@trigger().clientTrackingId” functio
 
 ![resubmittedRuntime](https://github.com/Logic-App-Support-Team/Blogs/blob/master/Resubmitted-Run-Runtime.png)
 
-                       
+ 
+Written by 
+Shashidharan Krishnan                   
